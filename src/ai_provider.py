@@ -67,7 +67,7 @@ VALID_TAXONOMY = {
     "Lawn and Garden": {
         "Garden Tools": ["Shovels", "Wheelbarrows", "Pruners", "Gloves"],
         "Garden Supplies": ["Fertilizers", "Soil Conditioners", "Planters", "Watering Systems"],
-        "Garden Decor": ["Flags", "Stakes", "Chimes", "Statues"],
+        "Garden Decor": ["Flags", "Stakes", "Chimes", "Statues", "Fountains", "Bird Baths"],
     },
     "Home and Gift": {
         "Home Decor": ["Candles", "Wall Art", "Seasonal Decorations"],
