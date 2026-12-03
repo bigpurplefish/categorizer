@@ -203,8 +203,9 @@ The taxonomy consists of three levels:
 - **Tags:** `Chickens`
 - **Subcategories:**
   1. Feed
-  2. Supplies (coops, feeders, waterers)
-  3. Accessories
+  2. Health
+  3. Supplies (coops, feeders, waterers)
+  4. Accessories
 
 #### Goats
 - **Tags:** `Goats`

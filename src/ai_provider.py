@@ -84,7 +84,7 @@ VALID_TAXONOMY = {
     },
     "Livestock and Farm": {
         "Horses": ["Feed", "Health", "Tack & Equipment", "Accessories"],
-        "Chickens": ["Feed", "Supplies (coops, feeders, waterers)", "Accessories"],
+        "Chickens": ["Feed", "Health", "Supplies (coops, feeders, waterers)", "Accessories"],
         "Goats": ["Feed", "Health", "Accessories"],
         "Sheep": ["Feed", "Health", "Accessories"],
         "General Farm Supplies": ["Buckets", "Scoops", "Fencing", "Tools"],
